@@ -1,5 +1,7 @@
 # jQuery Validation Unobtrusive for jQuery 4
 
+Add-on to jQuery Validation to enable unobtrusive validation options in data-* attributes.
+
 This repository contains a modified version of Microsoft's jQuery Validation Unobtrusive library with compatibility fixes for jQuery 4.
 
 The original project is available at:
